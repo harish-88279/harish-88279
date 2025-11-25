@@ -7,7 +7,7 @@
 </div>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/harish_88279">
+  <a href="https://www.linkedin.com/in/hj-harish-628079293">
     <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" />
   </a>
   <a href="mailto:hjharish2005@gmail.com">

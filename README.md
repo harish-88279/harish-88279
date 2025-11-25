@@ -1,10 +1,3 @@
-Understood. If you already have the `.svg` generated and hosting it manually, we just need to ensure the link renders correctly as an image.
-
-Here is the **refined, copy-paste ready code**. I kept the **corrected logos** (fixing the Java/HTML and MongoDB/MySQL mix-ups from your original snippet) and the **cleaner layout**, but I used your specific Snake SVG link.
-
-**One crucial fix I added:** I appended `?raw=true` to your snake image link. Without this, GitHub tries to show the file viewer UI instead of the actual image, which breaks the display in the README.
-
-```markdown
 <h1 align="center">
   <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=24&duration=3000&pause=1000&color=4682B4&center=true&vCenter=true&width=1000&lines=Hi+there!+I'm+Harish+HJ;M.Sc+Cyber+Security+%7C+PSG+College+of+Technology;Passionate+about+FullStack+Dev+%26+SecOps;Welcome+to+my+digital+space!+%F0%9F%9B%A1%EF%B8%8F" alt="Typing SVG" />
 </h1>

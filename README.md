@@ -7,10 +7,10 @@
 </div>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/YOUR_LINKEDIN_ID">
+  <a href="https://www.linkedin.com/in/harish_88279">
     <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" />
   </a>
-  <a href="mailto:YOUR_EMAIL@gmail.com">
+  <a href="mailto:hjharish2005@gmail.com">
     <img src="https://img.shields.io/badge/GMail-EA4335?style=for-the-badge&logo=gmail&logoColor=white" />
   </a>
 </p>
@@ -30,6 +30,7 @@
 <img src="https://img.shields.io/badge/Bash_Script-4EAA25?style=for-the-badge&logo=gnu-bash&logoColor=white" />
 
 **Full Stack & Databases**<br/>
+<img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" />
 <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" />
 <img src="https://img.shields.io/badge/Oracle_SQL-F80000?style=for-the-badge&logo=oracle&logoColor=white" />
 <img src="https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white" />
@@ -63,7 +64,9 @@
         <img src="https://github-readme-stats.vercel.app/api?username=harish-88279&show_icons=true&theme=tokyonight&count_private=true" width="400" />
       </td>
       <td align="center">
-        <img src="https://leetcard.jacoblin.cool/harish_88279?theme=tokyonight&font=Oxygen&ext=heatmap" width="400" />
+        <a href="https://leetcode.com/u/harish_88279/">
+          <img src="https://leetcard.jacoblin.cool/harish_88279?theme=tokyonight&font=Oxygen&ext=heatmap" width="400" />
+        </a>
       </td>
     </tr>
   </table>
@@ -75,6 +78,5 @@
 
 ### 🐍 Contribution Snake
 <div align="center">
-  <img src="https://github.com/NithinVikas-AV/harish-88279/blob/main/Snake_game_animation.svg?raw=true" width="850"/>
+  <img src="https://github.com/harish-88279/harish-88279/blob/main/Snake_game_animation.svg?raw=true" width="850"/>
 </div>
-```
